@@ -1,0 +1,10 @@
+[package]
+name = "dsl_parser_complex"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dsl_ast = {path = "../dsl_ast"}
+thiserror = {workspace = true}
+pest = "2.8.6"
+pest_derive = "2.8.6"

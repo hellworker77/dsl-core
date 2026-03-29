@@ -1,0 +1,21 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/dsl_api",
+    "crates/dsl_ir",
+    "crates/dsl_parser_simple",
+]
+
+[workspace.dependencies]
+serde = {version = "1.0.228", features = ["derive"]}
+thiserror = "2.0.18"
+bincode = "3.0.0"
+
+[profile.dev]
+opt-level = 0
+debug = true
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

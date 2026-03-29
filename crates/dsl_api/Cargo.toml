@@ -1,0 +1,11 @@
+[package]
+name = "dsl_api"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dsl_parser_simple = { path = "../dsl_parser_simple" }
+dsl_parser_complex = { path = "../dsl_parser_complex" }
+dsl_compiler = { path = "../dsl_compiler" }
+dsl_analyzer = { path = "../dsl_analyzer" }
+dsl_ir = { path = "../dsl_ir" }

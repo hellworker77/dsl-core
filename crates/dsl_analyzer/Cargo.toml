@@ -1,0 +1,7 @@
+[package]
+name = "dsl_analyzer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dsl_ast = { path = "../dsl_ast"}
